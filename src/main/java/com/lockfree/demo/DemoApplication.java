@@ -124,7 +124,7 @@ public class DemoApplication {
 
         // Wait a bit before starting consumers
         try {
-            Thread.sleep(100);
+            TimeUnit.SECONDS.sleep(1);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
